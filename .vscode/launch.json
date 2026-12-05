@@ -6,7 +6,6 @@
             "name": "main",
             "request": "launch",
             "mainClass": "Throws",
-            "projectName": "ThrowsProject"
      }
     ]
 }

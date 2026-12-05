@@ -18,6 +18,7 @@ class Throws{
         ch = prompt("Enter a letter");
 
         }
+        
         catch(java.io.IOException exc) {
 
         System.out.println("I/O exception occurred.");
